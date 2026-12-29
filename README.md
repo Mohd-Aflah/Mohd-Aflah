@@ -2,7 +2,7 @@
 
 I am a software engineer in Dubai. At work I build backend systems, APIs and integrations in C#, ASP.NET Core and SQL Server. In my own time I build and measure AI systems. I hold a BTech in computer science and am studying for an MBA.
 
-[Portfolio](https://aflah.xyz) | [All projects in 3D](https://aflah.xyz/projects/) | [LinkedIn](https://www.linkedin.com/in/mohd-aflah/) | [support@aflah.xyz](mailto:support@aflah.xyz)
+[Portfolio](https://aflah.xyz) | [All projects](https://dev.aflah.xyz/#projects) | [LinkedIn](https://www.linkedin.com/in/mohd-aflah/) | [support@aflah.xyz](mailto:support@aflah.xyz)
 
 ## Research
 
@@ -20,6 +20,7 @@ I co-authored a paper with six others on **brain tumor detection and segmentatio
 | [LLM Test Bench](https://github.com/Mohd-Aflah/llm-test-bench) ([demo](https://testbench.aflah.xyz/)) | Tells a real difference between models from luck. Python, React | A longer prompt made a model worse: 23 of 40 tasks passed, down from 34 |
 | [Demand Forecasting](https://github.com/Mohd-Aflah/demand-price-forecasting) ([demo](https://forecast.aflah.xyz/)) | Shop demand, and what a better forecast is worth. Python, scikit-learn, React | Error of 50.6% against 52.9% for the best simple rule, over 29,776 forecasts |
 | [AI Governance Desk](https://github.com/Mohd-Aflah/ai-governance-desk) ([demo](https://governance.aflah.xyz/)) | Sorts AI systems by EU AI Act risk. C#, ASP.NET Core, React | Agrees with 68 of 68 worked cases. No lawyer has reviewed it |
+| [Invoice Reader](https://github.com/Mohd-Aflah/invoice-reader) ([demo](https://invoice.aflah.xyz/)) | Reads receipts in the browser and checks the sums. TypeScript, React | From phone photos, 39 of 95 totals were right. When the sums agreed, 25 of 28 were |
 | [ECG Arrhythmia Detector](https://github.com/Mohd-Aflah/ecg-arrhythmia-detector) ([demo](https://ecg.aflah.xyz/)) | Marks unusual heartbeats in the browser. PyTorch, JavaScript | Tested on 47,576 beats from people it never saw, with its weak spots listed |
 
 Each README says how the numbers were made and where the project falls short.
