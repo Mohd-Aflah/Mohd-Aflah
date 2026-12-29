@@ -6,7 +6,7 @@ I am a software engineer in Dubai. At work I build backend systems, APIs and int
 
 ## Research
 
-**Brain tumor detection and segmentation**, ICCSCE 2025 ([paper](https://doi.org/10.2991/978-94-6463-858-5_49), [code](https://github.com/Mohd-Aflah/BRAIN-TUMOR-DETECTION-AND-SEGMENTATION), [demo](https://mohd-aflah.github.io/BRAIN-TUMOR-DETECTION-AND-SEGMENTATION/)). The paper reports 96% classification accuracy with EfficientNet-B0 and 81.2% segmentation mAP with YOLOv8.
+I co-authored a paper with six others on **brain tumor detection and segmentation**, published in the ICCSCE 2025 proceedings ([paper](https://doi.org/10.2991/978-94-6463-858-5_49), [code](https://github.com/Mohd-Aflah/BRAIN-TUMOR-DETECTION-AND-SEGMENTATION), [demo](https://mohd-aflah.github.io/BRAIN-TUMOR-DETECTION-AND-SEGMENTATION/)). It reports 96% classification accuracy with EfficientNet-B0 and 81.2% segmentation mAP with YOLOv8.
 
 ## AI projects, with measured results
 
