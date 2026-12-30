@@ -8,7 +8,19 @@ I am a software engineer in Dubai. At work I build backend systems, APIs and int
 
 I co-authored a paper with six others on **brain tumor detection and segmentation**, published in the ICCSCE 2025 proceedings ([paper](https://doi.org/10.2991/978-94-6463-858-5_49), [code](https://github.com/Mohd-Aflah/BRAIN-TUMOR-DETECTION-AND-SEGMENTATION), [demo](https://mohd-aflah.github.io/BRAIN-TUMOR-DETECTION-AND-SEGMENTATION/)). It reports 96% classification accuracy with EfficientNet-B0 and 81.2% segmentation mAP with YOLOv8.
 
-## AI projects, with measured results
+## AI products
+
+| Product | What it does | What I measured |
+|---|---|---|
+| **[ClauseGrid](https://clausegrid.aflah.xyz)** ([showcase](https://github.com/Mohd-Aflah/ClauseGrid-Showcase)) | RAG over AI, data and security laws. Every answer stands beside its clause. Python, LightGBM, TypeScript | On 99 test questions it answered 88% of those the laws cover and refused 96% of those they do not |
+| **[Loadline](https://loadline.aflah.xyz)** ([showcase](https://github.com/Mohd-Aflah/Loadline-Showcase)) | MLOps: forecasts Britain's electricity demand daily and retrains, tests and replaces its own model. Python, TypeScript | Error of 3.21% over 358 replayed days of 2026. The grid operator had 3.00%, "same time last week" 8.28% |
+| **[Headgate](https://headgate.aflah.xyz)** ([showcase](https://github.com/Mohd-Aflah/Headgate-Showcase)) | A gate in front of language models: policies, attack detection, budgets, evaluation, governance. Python, TypeScript | The detector stopped 86.3% of 967 unseen attacks and 0.7% of 1,679 harmless texts |
+| **[Stainwise](https://stainwise.aflah.xyz)** ([showcase](https://github.com/Mohd-Aflah/Stainwise-Showcase)) | Names the tissue in colon cancer sections, in the browser. Research only. PyTorch, ONNX, TypeScript | 88.5% on new patients of its first clinic, where colours alone reach 22%. On older scans 74%. The 97% on many hospitals proves less: colours alone reach 77% there |
+| **[Ledgerhand](https://ledgerhand.aflah.xyz)** ([showcase](https://github.com/Mohd-Aflah/Ledgerhand-Showcase)) | An agent that reads, checks and proposes on supplier invoices. A person signs. TypeScript | 45 of 48 invoices decided right for the right reason, 0 of 32 wrong payments |
+
+The code of these five is private. Each site has its full documentation, including where the product falls short.
+
+## Open-source AI projects
 
 | Project | What it does | What I measured |
 |---|---|---|
@@ -20,7 +32,6 @@ I co-authored a paper with six others on **brain tumor detection and segmentatio
 | [LLM Test Bench](https://github.com/Mohd-Aflah/llm-test-bench) ([demo](https://testbench.aflah.xyz/)) | Tells a real difference between models from luck. Python, React | A longer prompt made a model worse: 23 of 40 tasks passed, down from 34 |
 | [Demand Forecasting](https://github.com/Mohd-Aflah/demand-price-forecasting) ([demo](https://forecast.aflah.xyz/)) | Shop demand, and what a better forecast is worth. Python, scikit-learn, React | Error of 50.6% against 52.9% for the best simple rule, over 29,776 forecasts |
 | [AI Governance Desk](https://github.com/Mohd-Aflah/ai-governance-desk) ([demo](https://governance.aflah.xyz/)) | Sorts AI systems by EU AI Act risk. C#, ASP.NET Core, React | Agrees with 68 of 68 worked cases. No lawyer has reviewed it |
-| [Invoice Reader](https://github.com/Mohd-Aflah/invoice-reader) ([demo](https://invoice.aflah.xyz/)) | Reads receipts in the browser and checks the sums. TypeScript, React | From phone photos, 39 of 95 totals were right. When the sums agreed, 25 of 28 were |
 | [ECG Arrhythmia Detector](https://github.com/Mohd-Aflah/ecg-arrhythmia-detector) ([demo](https://ecg.aflah.xyz/)) | Marks unusual heartbeats in the browser. PyTorch, JavaScript | Tested on 47,576 beats from people it never saw, with its weak spots listed |
 
 Each README says how the numbers were made and where the project falls short.
@@ -30,11 +41,10 @@ Each README says how the numbers were made and where the project falls short.
 - [Money Manager](https://moneymanager.aflah.xyz): private personal finance that works offline
 - [Science Lab](https://lab.aflah.xyz): physics and chemistry simulations in the browser
 - [Weather Cast](https://weathercast.aflah.xyz): forecasts, maps and a 3D globe
-- [Orbital Mechanics Simulator](https://orbits.aflah.xyz/), [Anatomy Explorer](https://anatomy.aflah.xyz/) and [Neural Network Visualizer](https://neural.aflah.xyz/): 3D in the browser
 
 ## What I work with
 
 - **Backend:** C#, ASP.NET Core, SQL Server, Node.js, Python, FastAPI
-- **AI and data:** PyTorch, TensorFlow, YOLO, scikit-learn, retrieval, model evaluation
+- **AI and data:** PyTorch, TensorFlow, YOLO, scikit-learn, LightGBM, ONNX, RAG, agents, MLOps, model evaluation
 - **Web and mobile:** React, TypeScript, Three.js, React Native, Flutter
 - **Delivery:** GitHub Actions, Docker, Azure, IIS
