@@ -32,6 +32,7 @@ The code of these five is private. Each site has its full documentation, includi
 | [LLM Test Bench](https://github.com/Mohd-Aflah/llm-test-bench) ([demo](https://testbench.aflah.xyz/)) | Tells a real difference between models from luck. Python, React | A longer prompt made a model worse: 23 of 40 tasks passed, down from 34 |
 | [Demand Forecasting](https://github.com/Mohd-Aflah/demand-price-forecasting) ([demo](https://forecast.aflah.xyz/)) | Shop demand, and what a better forecast is worth. Python, scikit-learn, React | Error of 50.6% against 52.9% for the best simple rule, over 29,776 forecasts |
 | [AI Governance Desk](https://github.com/Mohd-Aflah/ai-governance-desk) ([demo](https://governance.aflah.xyz/)) | Sorts AI systems by EU AI Act risk. C#, ASP.NET Core, React | Agrees with 68 of 68 worked cases. No lawyer has reviewed it |
+| [Research Assistant](https://github.com/Mohd-Aflah/research-assistant-multi-agent) ([demo](https://research.aflah.xyz/)) | Several agents research at once, one writes. A program checks each figure against its source. JavaScript, Claude API | Not measured on real topics yet. The check finds all three mistakes planted in its example |
 | [ECG Arrhythmia Detector](https://github.com/Mohd-Aflah/ecg-arrhythmia-detector) ([demo](https://ecg.aflah.xyz/)) | Marks unusual heartbeats in the browser. PyTorch, JavaScript | Tested on 47,576 beats from people it never saw, with its weak spots listed |
 
 Each README says how the numbers were made and where the project falls short.
