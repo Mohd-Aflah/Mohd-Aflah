@@ -18,7 +18,7 @@ I co-authored a paper with six others on **brain tumor detection and segmentatio
 | **[Stainwise](https://stainwise.aflah.xyz)** ([showcase](https://github.com/Mohd-Aflah/Stainwise-Showcase)) | Names the tissue in colon cancer sections, in the browser. Research only. PyTorch, ONNX, TypeScript | 88.5% on new patients of its first clinic, where colours alone reach 22%. On older scans 74%. The 97% on many hospitals proves less: colours alone reach 77% there |
 | **[Ledgerhand](https://ledgerhand.aflah.xyz)** ([showcase](https://github.com/Mohd-Aflah/Ledgerhand-Showcase)) | An agent that reads, checks and proposes on supplier invoices. A person signs. TypeScript | 45 of 48 invoices decided right for the right reason, 0 of 32 wrong payments |
 
-The code of these five is private. Each site has its full documentation, including where the product falls short.
+The code of these five is private. Each site has its full documentation and a research paper, including where the product falls short.
 
 ## Open-source AI projects
 
@@ -32,10 +32,18 @@ The code of these five is private. Each site has its full documentation, includi
 | [LLM Test Bench](https://github.com/Mohd-Aflah/llm-test-bench) ([demo](https://testbench.aflah.xyz/)) | Tells a real difference between models from luck. Python, React | A longer prompt made a model worse: 23 of 40 tasks passed, down from 34 |
 | [Demand Forecasting](https://github.com/Mohd-Aflah/demand-price-forecasting) ([demo](https://forecast.aflah.xyz/)) | Shop demand, and what a better forecast is worth. Python, scikit-learn, React | Error of 50.6% against 52.9% for the best simple rule, over 29,776 forecasts |
 | [AI Governance Desk](https://github.com/Mohd-Aflah/ai-governance-desk) ([demo](https://governance.aflah.xyz/)) | Sorts AI systems by EU AI Act risk. C#, ASP.NET Core, React | Agrees with 68 of 68 worked cases. No lawyer has reviewed it |
-| [Research Assistant](https://github.com/Mohd-Aflah/research-assistant-multi-agent) ([demo](https://research.aflah.xyz/)) | Several agents research at once, one writes. A program checks each figure against its source. JavaScript, Claude API | Not measured on real topics yet. The check finds all three mistakes planted in its example |
+| [Research Assistant](https://github.com/Mohd-Aflah/research-assistant-multi-agent) ([demo](https://research.aflah.xyz/)) | Several agents research at once, one writes. A program checks each figure against its source. JavaScript, with a free model on your own computer or the Claude API | Not measured on real topics yet. The check finds all three mistakes planted in its example |
 | [ECG Arrhythmia Detector](https://github.com/Mohd-Aflah/ecg-arrhythmia-detector) ([demo](https://ecg.aflah.xyz/)) | Marks unusual heartbeats in the browser. PyTorch, JavaScript | Tested on 47,576 beats from people it never saw, with its weak spots listed |
 
-Each README says how the numbers were made and where the project falls short.
+Each project has a short research paper in `docs/PAPER.md`: question, method, data, results, failures and references. Everything runs on your own computer without a paid service.
+
+## 3D and science
+
+- [3D Anatomy Explorer](https://anatomy.aflah.xyz) ([code](https://github.com/Mohd-Aflah/anatomy-explorer-3d)): take a human body apart and cut it open
+- [3D Molecule Viewer](https://molecules.aflah.xyz) ([code](https://github.com/Mohd-Aflah/molecule-viewer-3d)): find, measure and compare compounds, checked against PubChem
+- [Neural Network Visualizer](https://neural.aflah.xyz) ([code](https://github.com/Mohd-Aflah/neural-network-visualizer-3d)): train a real network and watch it learn
+- [Orbital Mechanics Simulator](https://orbits.aflah.xyz) ([code](https://github.com/Mohd-Aflah/orbital-mechanics-simulator)): plan trips between the planets on their real orbits
+- [Sign Language to Text](https://signs.aflah.xyz) ([code](https://github.com/Mohd-Aflah/sign-language-to-text)): the fingerspelling alphabet, read from your camera
 
 ## Apps
 
