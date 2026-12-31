@@ -1,0 +1,2 @@
+The banner and the results panel use the Archivo typeface (SIL Open Font License 1.1).
+Electricity data: supported by National Energy SO Open Data. Weather data by Open-Meteo.com (CC BY 4.0).
